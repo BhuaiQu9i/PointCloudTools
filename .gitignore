@@ -1,0 +1,21 @@
+# CMake build directories
+build/
+build-vscode/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compiled files
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.dll
+*.lib
+
+# VS Code logs
+.vscode/*.log

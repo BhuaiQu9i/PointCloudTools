@@ -1,0 +1,11 @@
+{
+    "version": 4,
+    "configurations": [{
+        "name": "PCL-MSVC-x64",
+        "compilerPath": "F:/Microsoft Visual Studio/Visual Studio IDE/VC/Tools/MSVC/14.40.33807/bin/Hostx64/x64/cl.exe",
+        "intelliSenseMode": "windows-msvc-x64",
+        "cppStandard": "c++17",
+        "includePath": ["${workspaceFolder}/**", "E:/PCL 1.14.1/include/pcl-1.14", "E:/PCL 1.14.1/3rdParty/Eigen3/include/eigen3", "E:/PCL 1.14.1/3rdParty/Boost/include/boost-1_84", "E:/PCL 1.14.1/3rdParty/VTK/include/vtk-9.3", "E:/PCL 1.14.1/3rdParty/FLANN/include", "E:/PCL 1.14.1/3rdParty/Qhull/include"],
+        "defines": ["_CRT_SECURE_NO_WARNINGS"]
+    }]
+}

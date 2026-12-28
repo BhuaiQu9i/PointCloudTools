@@ -1,0 +1,7 @@
+{
+    "files.encoding": "utf8",
+    "C_Cpp.default.compilerPath": "F:/Microsoft Visual Studio/Visual Studio IDE/VC/Tools/MSVC/14.40.33807/bin/Hostx64/x64/cl.exe",
+    "C_Cpp.default.intelliSenseMode": "windows-msvc-x64",
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.default.includePath": ["${workspaceFolder}/**", "E:/PCL 1.14.1/include/pcl-1.14", "E:/PCL 1.14.1/3rdParty/Eigen3/include/eigen3", "E:/PCL 1.14.1/3rdParty/Boost/include/boost-1_84", "E:/PCL 1.14.1/3rdParty/VTK/include/vtk-9.3", "E:/PCL 1.14.1/3rdParty/FLANN/include", "E:/PCL 1.14.1/3rdParty/Qhull/include"]
+}
