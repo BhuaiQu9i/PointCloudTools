@@ -44,4 +44,9 @@ int main(){
         2,
         "cloud"
     );
+
+    viewer.addCoordinateSystem(0.1);
+    viewer.resetCamera();
+    viewer.spin();
+    return 0;
 }
