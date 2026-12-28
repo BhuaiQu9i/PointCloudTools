@@ -1,0 +1,47 @@
+/**
+ * @file read_ply.cpp
+ * @brief 读取PLY格式点云并进行可视化
+ * @project PointCloudTools
+ *
+ * @description
+ * 1. 读取PLY点云文件
+ * 2. 获取点云数量
+ * 3. 可视化点云
+ *
+ * @input  data/bunny.ply
+ * @dependency PCL 1.14.1
+ */
+#include <iostream>
+#include <pcl/io/ply_io.h>
+#include <pcl/point_types.h>
+#include <pcl/visualization/pcl_visualizer.h>
+
+using namespace std;
+
+int main(){
+    pcl::PointCloud<pcl::PointXYZ>::Ptr cloud(
+        new pcl::PointCloud<pcl::PointXYZ>
+    );
+
+    string file_path = "";
+
+    if(pcl::io::loadPLYFile<pcl::PointXYZ>(file_path, *cloud) == -1){
+        cerr << "Fail to load PLY file" << endl;
+        return -1;
+    }
+
+    cout << "Successfully load PLY file!" << endl;
+    cout << "Point count:" << cloud->size() << endl;
+    cout << "Width:" << cloud->width << endl;
+    cout << "Height:"<< cloud->height << endl;
+
+    pcl::visualization::PCLVisualizer viewer("PLY viewer");
+    viewer.setBackgroundColor(0,0,0);
+    viewer.addPointCloud<pcl::PointXYZ>(cloud, "cloud");
+
+    viewer.setPointCloudRenderingProperties(
+        pcl::visualization::PCL_VISUALIZER_POINT_SIZE,
+        2,
+        "cloud"
+    );
+}
