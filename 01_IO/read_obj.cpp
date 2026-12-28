@@ -13,7 +13,7 @@
  */
 #include <iostream>
 #include <pcl/io/obj_io.h>
-#include <pcl/Point_types.h>
+#include <pcl/point_types.h>
 #include <pcl/visualization/pcl_visualizer.h>
 
 using namespace std;
@@ -25,12 +25,12 @@ int main(){
 
     string file_path = "";
 
-    if(pcl::io::loadOBJFile(file_path, *cloud) == -1){
-        cerr << "Fail to read OJB file" << endl;
+    if(pcl::io::loadOBJFile<pcl::PointXYZ>(file_path, *cloud) == -1){
+        cerr << "Fail to read OBJ file" << endl;
         return -1;
     }
 
-    cout << "Successfully load OJB file" << endl;
+    cout << "Successfully load OBJ file" << endl;
     cout << "Point count:" << cloud->size() << endl;
     cout << "Width:" << cloud->width << endl;
     cout << "Height:" << cloud->height << endl; 
@@ -44,4 +44,9 @@ int main(){
         2,
         "cloud"
     );
+
+    viewer.addCoordinateSystem(0.1);
+    viewer.resetCamera();
+    viewer.spin();
+    return 0;
 }
