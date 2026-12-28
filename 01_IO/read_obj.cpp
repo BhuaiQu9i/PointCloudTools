@@ -8,7 +8,7 @@
  * 2. 获取点云数量
  * 3. 可视化点云
  *
- * @input  data/model.obj
+ * @input  data/cube.obj
  * @dependency PCL 1.14.1
  */
 #include <iostream>
@@ -23,7 +23,7 @@ int main(){
         new pcl::PointCloud<pcl::PointXYZ>
     );
 
-    string file_path = "";
+    string file_path = "data/cube.obj";
 
     if(pcl::io::loadOBJFile<pcl::PointXYZ>(file_path, *cloud) == -1){
         cerr << "Fail to read OBJ file" << endl;
@@ -35,7 +35,7 @@ int main(){
     cout << "Width:" << cloud->width << endl;
     cout << "Height:" << cloud->height << endl; 
 
-    pcl::visualization::PCLVisualizer viewer("OJB viewer");
+    pcl::visualization::PCLVisualizer viewer("OBJ viewer");
     viewer.setBackgroundColor(0,0,0);
     viewer.addPointCloud<pcl::PointXYZ>(cloud, "cloud");
 
@@ -46,7 +46,7 @@ int main(){
     );
 
     viewer.addCoordinateSystem(0.1);
-    viewer.resetCamera();
+    viewer.setCameraPosition(3.5, -5.0, 3.0, 0, 0, 0, 0, 0, 1);
     viewer.spin();
     return 0;
 }

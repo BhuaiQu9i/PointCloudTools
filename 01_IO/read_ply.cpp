@@ -8,7 +8,7 @@
  * 2. 获取点云数量
  * 3. 可视化点云
  *
- * @input  data/bunny.ply
+ * @input  data/cube.ply
  * @dependency PCL 1.14.1
  */
 #include <iostream>
@@ -23,7 +23,7 @@ int main(){
         new pcl::PointCloud<pcl::PointXYZ>
     );
 
-    string file_path = "";
+    string file_path = "data/cube.ply";
 
     if(pcl::io::loadPLYFile<pcl::PointXYZ>(file_path, *cloud) == -1){
         cerr << "Fail to load PLY file" << endl;
@@ -46,7 +46,7 @@ int main(){
     );
 
     viewer.addCoordinateSystem(0.1);
-    viewer.resetCamera();
+    viewer.setCameraPosition(3.5, -5.0, 3.0, 0, 0, 0, 0, 0, 1);
     viewer.spin();
     return 0;
 }
