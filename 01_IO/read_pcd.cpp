@@ -47,7 +47,7 @@ int main(){
     );
 
     viewer.addCoordinateSystem(0.1);
-    viewer.setCameraPosition(3.5, -5.0, 3.0, 0, 0, 0, 0, 0, 1);
+    viewer.resetCamera();
     viewer.spin();
     return 0;
 }
