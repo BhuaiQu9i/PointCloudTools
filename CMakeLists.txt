@@ -8,10 +8,14 @@ include_directories(${PCL_INCLUDE_DIRS})
 include_directories("E:/PCL 1.14.1/include/pcl-1.14")
 link_directories(${PCL_LIBRARY_DIRS})
 add_definitions(${PCL_DEFINITIONS})
-file(GLOB reader_sources CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/01_IO/read_*.cpp")
-foreach(source IN LISTS reader_sources)
-    get_filename_component(reader "${source}" NAME_WE)
-    add_executable(${reader} "${source}")
-    target_compile_options(${reader} PRIVATE /utf-8 /bigobj)
-    target_link_libraries(${reader} PRIVATE ${PCL_LIBRARIES})
+file(GLOB io_sources CONFIGURE_DEPENDS
+    "${CMAKE_CURRENT_SOURCE_DIR}/01_IO/readExamples/read_*.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/01_IO/saveExamples/save_*.cpp"
+)
+
+foreach(source IN LISTS io_sources)
+    get_filename_component(example "${source}" NAME_WE)
+    add_executable(${example} "${source}")
+    target_compile_options(${example} PRIVATE /utf-8 /bigobj)
+    target_link_libraries(${example} PRIVATE ${PCL_LIBRARIES})
 endforeach()
