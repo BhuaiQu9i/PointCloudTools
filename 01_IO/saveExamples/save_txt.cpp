@@ -63,4 +63,47 @@
     cloud->width = static_cast<uint32_t>(cloud->size());
     cloud->height = 1;
     cloud->is_dense = true;
- }
+
+    ofstream ofs(file_path);
+    if(!ofs.is_open()){
+        cerr << "Fail to open TXT file" << endl;
+        return -1;
+    }
+
+    ofs << setprecision(numeric_limits<float>::max_digits10);
+
+    for(const pcl::PointXYZ& pt : cloud->points){
+        ofs << pt.x << " "
+            << pt.y << " "
+            << pt.z << '\n';
+    }
+
+    ofs.close();
+
+    if(!ofs){
+        cerr << "Fail to save TXT file" << endl;
+        return -1;
+    }
+
+    cout << "Successfully saved TXT file" << endl;
+    cout << "File path:" << file_path << endl;
+    cout << "Point count:" << cloud->size() << endl;
+    cout << "Width:" << cloud->width << endl;
+    cout << "Height:" << cloud->height << endl;
+    cout << "Is dense:" << boolalpha << cloud->is_dense << endl;
+ 
+    pcl::visualization::PCLVisualizer viewer("TXT viewer");
+    viewer.setBackgroundColor(0,0,0);
+    viewer.addPointCloud(cloud, "cloud");
+
+    viewer.setPointCloudRenderingProperties(
+        pcl::visualization::PCL_VISUALIZER_POINT_SIZE,
+        2,
+        "cloud"
+    );
+
+    viewer.addCoordinateSystem(0.1);
+    viewer.resetCamera();
+    viewer.spin();
+    return 0;
+}
