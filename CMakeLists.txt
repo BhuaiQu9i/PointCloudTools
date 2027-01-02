@@ -11,6 +11,7 @@ add_definitions(${PCL_DEFINITIONS})
 file(GLOB io_sources CONFIGURE_DEPENDS
     "${CMAKE_CURRENT_SOURCE_DIR}/01_IO/readExamples/read_*.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/01_IO/saveExamples/save_*.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/01_IO/convertExamples/*.cpp"
 )
 
 foreach(source IN LISTS io_sources)
