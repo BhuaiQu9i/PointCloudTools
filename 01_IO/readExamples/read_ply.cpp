@@ -23,7 +23,7 @@ int main(){
         new pcl::PointCloud<pcl::PointXYZ>
     );
 
-    string file_path = "data/cube.ply";
+    string file_path = "data/01_IO/saveExamples/cube.ply";
 
     if(pcl::io::loadPLYFile<pcl::PointXYZ>(file_path, *cloud) == -1){
         cerr << "Fail to load PLY file" << endl;

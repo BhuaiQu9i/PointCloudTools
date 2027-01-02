@@ -21,4 +21,4 @@ build-vscode/
 .vscode/*.log
 
 # Keep OBJ point cloud and model files
-!/data/*.obj
+!/data/**/*.obj

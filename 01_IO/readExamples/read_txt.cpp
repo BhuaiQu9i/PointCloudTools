@@ -24,7 +24,7 @@ int main(){
         new pcl::PointCloud<pcl::PointXYZ>
     );
 
-    string file_path = "data/cube.txt";
+    string file_path = "data/01_IO/saveExamples/cube.txt";
 
     ifstream ifs(file_path);
     if(!ifs.is_open()){

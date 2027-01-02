@@ -29,7 +29,7 @@ int main(){
         new pcl::PointCloud<pcl::PointXYZ>
     );
 
-    string file_path = "data/cube.csv";
+    string file_path = "data/01_IO/saveExamples/cube.csv";
 
     ifstream ifs(file_path);
     if(!ifs.is_open()){

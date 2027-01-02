@@ -24,7 +24,7 @@ int main(){
         new pcl::PointCloud<pcl::PointXYZ>
     );
 
-    string file_path = "data/cube.pcd";
+    string file_path = "data/01_IO/saveExamples/cube.pcd";
 
     if(pcl::io::loadPCDFile<pcl::PointXYZ>(file_path, *cloud) == -1){
         cerr << "Fail to load PCD file!" << endl;

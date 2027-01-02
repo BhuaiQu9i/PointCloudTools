@@ -27,7 +27,7 @@ int main(){
         new pcl::PointCloud<pcl::PointXYZ>
     );
 
-    string file_path = "data/sphere.pcd";
+    string file_path = "data/01_IO/saveExamples/sphere.pcd";
 
     const float pi = acos(-1.0f);
     float radius = 0.5f;
