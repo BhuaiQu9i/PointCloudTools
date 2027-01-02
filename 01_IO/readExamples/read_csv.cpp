@@ -8,7 +8,7 @@
  * 2. 处理CRLF行尾、引号包裹字段与多余列
  * 3. 统计点云元信息并进行可视化
  *
- * @input  data/cube.csv
+ * @input  data/01_IO/readExamples/cube.csv
  * @dependency PCL 1.14.1
  */
 #include <cctype>
@@ -29,7 +29,7 @@ int main(){
         new pcl::PointCloud<pcl::PointXYZ>
     );
 
-    string file_path = "data/01_IO/saveExamples/cube.csv";
+    string file_path = "data/01_IO/readExamples/cube.csv";
 
     ifstream ifs(file_path);
     if(!ifs.is_open()){

@@ -8,7 +8,7 @@
  * 2. 设置点云元信息并保存为TXT格式文件
  * 3. 输出点云元信息并进行可视化
  *
- * @output data/sphere.txt
+ * @output data/01_IO/saveExamples/sphere.txt
  * @dependency PCL 1.14.1
  */
 

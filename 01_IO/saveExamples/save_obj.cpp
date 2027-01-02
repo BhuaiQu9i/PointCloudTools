@@ -8,7 +8,7 @@
  * 2. 设置点云元信息并保存为OBJ格式文件
  * 3. 输出点云元信息并进行可视化
  *
- * @output data/sphere.obj
+ * @output data/01_IO/saveExamples/sphere.obj
  * @dependency PCL 1.14.1
  */
 
@@ -30,7 +30,7 @@ int main(){
         new pcl::PointCloud<pcl::PointXYZ>
     );
 
-    string file_path = "data/01_IO/saveExamples/sphere.obj"
+    string file_path = "data/01_IO/saveExamples/sphere.obj";
 
     const float pi = acos(-1.0f);
     float radius = 0.5f;

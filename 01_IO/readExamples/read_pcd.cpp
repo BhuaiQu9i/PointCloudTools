@@ -8,7 +8,7 @@
  * 2. 获取点云数量
  * 3. 可视化点云
  *
- * @input  data/cube.pcd
+ * @input  data/01_IO/readExamples/cube.pcd
  * @dependency PCL 1.14.1
  */
 
@@ -24,7 +24,7 @@ int main(){
         new pcl::PointCloud<pcl::PointXYZ>
     );
 
-    string file_path = "data/01_IO/saveExamples/cube.pcd";
+    string file_path = "data/01_IO/readExamples/cube.pcd";
 
     if(pcl::io::loadPCDFile<pcl::PointXYZ>(file_path, *cloud) == -1){
         cerr << "Fail to load PCD file!" << endl;

@@ -8,7 +8,7 @@
  * 2. 设置点云元信息并保存为PLY格式文件
  * 3. 输出点云元信息并进行可视化
  *
- * @output data/sphere.ply
+ * @output data/01_IO/saveExamples/sphere.ply
  * @dependency PCL 1.14.1
  */
 

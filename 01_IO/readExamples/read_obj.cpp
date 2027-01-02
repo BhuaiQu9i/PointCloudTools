@@ -8,7 +8,7 @@
  * 2. 获取点云数量
  * 3. 可视化点云
  *
- * @input  data/cube.obj
+ * @input  data/01_IO/readExamples/cube.obj
  * @dependency PCL 1.14.1
  */
 #include <iostream>
@@ -23,7 +23,7 @@ int main(){
         new pcl::PointCloud<pcl::PointXYZ>
     );
 
-    string file_path = "data/01_IO/saveExamples/cube.obj";
+    string file_path = "data/01_IO/readExamples/cube.obj";
 
     if(pcl::io::loadOBJFile<pcl::PointXYZ>(file_path, *cloud) == -1){
         cerr << "Fail to read OBJ file" << endl;

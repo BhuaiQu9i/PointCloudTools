@@ -8,7 +8,7 @@
  * 2. 获取点云数量
  * 3. 可视化点云
  *
- * @input  data/cube.txt
+ * @input  data/01_IO/readExamples/cube.txt
  * @dependency PCL 1.14.1
  */
 #include <fstream>
@@ -24,7 +24,7 @@ int main(){
         new pcl::PointCloud<pcl::PointXYZ>
     );
 
-    string file_path = "data/01_IO/saveExamples/cube.txt";
+    string file_path = "data/01_IO/readExamples/cube.txt";
 
     ifstream ifs(file_path);
     if(!ifs.is_open()){
